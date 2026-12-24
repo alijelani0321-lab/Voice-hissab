@@ -7,14 +7,6 @@ import android.widget.Button
 import android.widget.TextView
 import androidx.recyclerview.widget.RecyclerView
 
-data class OrderItem(
-    val name: String,
-    val quantity: Double,
-    val unitPrice: Double
-) {
-    val total: Double get() = quantity * unitPrice
-}
-
 class OrderAdapter(
     private val items: MutableList<OrderItem>,
     private val onDelete: (Int) -> Unit
